@@ -21,6 +21,11 @@
 
   "Mod+F" = "window-toggle-fullscreen";
 
+  "Mod+S" = "scratchpad-toggle";
+  "Mod+Alt+S" = "scratchpad-focus-next";
+  "Mod+Shift+S" = "window-move-to-scratchpad";
+  "Mod+Ctrl+S" = "window-restore-from-scratchpad";
+
   "Mod+Tab" = "window-focus-next";
   "Mod+Shift+Tab" = "window-focus-previous";
 
