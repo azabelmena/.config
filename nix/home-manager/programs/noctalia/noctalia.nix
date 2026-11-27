@@ -6,11 +6,6 @@ background = pkgs.fetchurl {
   hash = "sha256-JNzIzoF6JWSofgIpgs47tj7GUl8sCJrwLmd91EGc0Po=";
 };
 
-avatar = pkgs.fetchurl {
-  url = "https://github.com/azabelmena/Wallpapers/blob/main/gruvbox/cat-10-e1573844975155.jpg?raw=true";
-  hash = "sha256-nXJSDjjKfcDNio8c/PB2767swiGHzK/mlurmr6J6tHI=";
-};
-
 lock = pkgs.fetchurl {
   url = "https://github.com/azabelmena/Wallpapers/blob/main/gruvbox/gruvbox-dark-lockscreen-scalable.png?raw=true";
   hash = "sha256-05u9+1/Vq8e7MfW8IhZJtBs6SWoQMZpjW7lcJ40+0qE=";
@@ -28,63 +23,7 @@ in
       builtin = "Gruvbox";
     };
 
-    shell = {
-      clipboard_history_max_entries = 20;
-      polkit_agent = true;
-      password_style = "random";
-      screen_time_enabled = true;
-      settings_show_advanced = true;
-      time_format = "%H:%M:%S";
-      date_format = "%d.%m.%Y";
-
-      screenshot = {
-        save_to_file = true;
-        directory = "~/Pictures/Screenshots/";
-        format = "png";
-        freeze_screen = true;
-        show_cursor = false;
-        annotate = true;
-      };
-
-
-      avatar_path = "${avatar}";
-
-      panel = {
-        clipboard_placement = "attached";
-
-        control_center_placement = "floating";
-        control_center_position = "center";
-      };
-      session = {
-        actions = [
-        {
-          action = "lock";
-          enabled = true;
-          variant = "default";
-        }
-        {
-          action = "lock_and_suspend";
-          enabled = true;
-          variant = "default";
-        }
-        {
-          action = "logout";
-          enabled = true;
-          variant = "default";
-        }
-        {
-          action = "reboot";
-          enabled = true;
-          variant = "default";
-        }
-        {
-          action = "shutdown";
-          enabled = true;
-          variant = "destructive";
-        }
-        ];
-      };
-    };
+    shell = ( import ./shell.nix { inherit pkgs; } );
 
     control_center = {
       sidebar = "full";
@@ -118,6 +57,7 @@ in
       wallpaper = "${lock}";
       transition = [ "crt" ];
     };
+
     lockscreen_widgets = ( import ./lockscreen_widgets.nix );
 
     notification = {
@@ -221,204 +161,9 @@ in
       };
     };
 
-    bar = {
-      order = [ "side_left" "side_right" "top" "bottom" ];
+    bar = ( import ./bar.nix );
 
-      side_left = {
-        enabled = true;
-        position = "left";
-        start = [];
-        center = [];
-        end = [];
-        margin_edge = 0;
-        margin_ends = 0;
-        radius = 0;
-        thickness = 10;
-      };
-
-      side_right = {
-        enabled = true;
-        position = "right";
-        start = [];
-        center = [];
-        end = [];
-        margin_edge = 0;
-        margin_ends = 0;
-        radius = 0;
-        thickness = 10;
-      };
-
-      top = {
-        enabled = true;
-        position = "top";
-
-        start = [
-          "nixOS_logo" "workspaces" "active_window"
-        ];
-        center = [
-          "clock"
-        ];
-        end = [
-          "screenshot"
-          "caffeine" "notifications" "clipboard" "network"
-          "bluetooth" "volume" "brightness"
-          "battery" "session"
-        ];
-        margin_edge = 0;
-        margin_ends = 0;
-        radius = 0;
-        radius_bottom_left = 80;
-        radius_bottom_right = 80;
-        concave_edge_corners = true;
-        scale = 1.25;
-        thickness = 25;
-        widget_spacing = 10;
-
-      };
-
-      bottom = {
-        enabled = true;
-        position = "bottom";
-
-        monitor = {
-          "HDMI-A-1" = {
-            match = "HDMI-A-1";
-            start = [
-              "cpu" "ram" "cpu_temp"
-                "disk0" "disk1" "disk2" "disk3"
-            ];
-            center = [ "audio_visualizer" ];
-            end = [ "net_up" "net_down" ];
-          };
-          "eDP-1" = {
-            match = "eDP-1";
-            start = [
-              "cpu" "ram" "cpu_temp"
-                "disk0" "disk4"
-            ];
-            center = [ "audio_visualizer" ];
-            end = [ "net_up" "net_down" ];
-          };
-        };
-
-        margin_edge = 0;
-        margin_ends = 0;
-        radius = 0;
-        radius_top_left = 80;
-        radius_top_right = 80;
-        concave_edge_corners = true;
-        scale = 1.25;
-        thickness = 25;
-        widget_spacing = 10;
-      };
-
-    };
-
-    widget = {
-
-      active_window = {
-        min_length = 80;
-        max_length = 260;
-        icon_size = 14;
-        title_scroll = "always";
-        display = "icon_and_text";
-        show_empty_label = false;
-      };
-
-      audio_visualizer = {
-        bands = 128;
-        color_1 = "primary";
-        color_2 = "secondary";
-        show_when_idle = true;
-        width = 400;
-      };
-
-      screenshot = {
-        glyph = "camera";
-
-        actions = {
-          left = "screenshot-window";
-          middle = "screenshot-fullscreen";
-        };
-
-      };
-      clock = {
-        format = "{:%H:%M:%S}";
-      };
-      nixOS_logo = {
-        type = "custom_button";
-        color = "primary";
-        glyph = "";
-        icon_color = "primary";
-        label = "";
-      };
-      cpu= {
-        type = "sysmon";
-        stat = "cpu_usage";
-      };
-      gpu = {
-        type = "sysmon";
-        stat = "gpu_usage";
-      };
-      ram = {
-        type = "sysmon";
-        stat = "ram_used";
-      };
-      cpu_temp = {
-        type = "sysmon";
-        stat = "cpu_temp";
-      };
-      gpu_temp = {
-        type = "sysmon";
-        stat = "gpu_temp";
-      };
-
-      disk0 = {
-        type = "sysmon";
-        glyph = "device-floppy";
-        stat = "disk_used_pct";
-        path = "/";
-      };
-      disk1 = {
-        type = "sysmon";
-        glyph = "disc";
-        stat = "disk_used_pct";
-        path = "/home/alec/Audio";
-      };
-      disk2 = {
-        type = "sysmon";
-        glyph = "player-track-next";
-        stat = "disk_used_pct";
-        path = "/home/alec/Video";
-      };
-      disk3 = {
-        type = "sysmon";
-        glyph = "brand-steam";
-        stat = "disk_used_pct";
-        path = "/home/alec/Games";
-      };
-      disk4 = {
-        type = "sysmon";
-        glyph = "database";
-        stat = "disk_used_pct";
-        path = "/home/alec/storage";
-      };
-
-      net_up = {
-        type = "sysmon";
-        stat = "net_tx";
-      };
-      net_down = {
-        type = "sysmon";
-        stat = "net_rx";
-      };
-
-      battery = {
-        type = "battery";
-        device = "BAT1";
-      };
-
-    };
+    widget =  ( import ./widget.nix);
 
     plugins = {
       enabled = [
