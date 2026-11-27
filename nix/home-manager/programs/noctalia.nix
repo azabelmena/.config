@@ -107,12 +107,15 @@ in
 
     lockscreen = {
       enabled = true;
+      lock_before_suspend = true;
+      grace_period = 0;
       fingerprint = true;
       allow_empty_password = false;
       blurred_desktop = false;
       blur_intensity = 0.5;
       tint_intensity = 0;
       wallpaper = "${lock}";
+      transition = [ "crt" ];
     };
 
     notification = {
@@ -200,6 +203,8 @@ in
     };
 
     idle = {
+      pre_action_fade_seconds = 0;
+
       behavior = {
         lock = {
           enabled = true;
