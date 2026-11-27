@@ -118,6 +118,7 @@ in
       wallpaper = "${lock}";
       transition = [ "crt" ];
     };
+    lockscreen_widgets = ( import ./lockscreen_widgets.nix );
 
     notification = {
       enable_daemon = true;

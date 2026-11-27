@@ -10,7 +10,7 @@
   foot = (import ../../programs/foot.nix { inherit pkgs lib; });
   git = ( import ../../programs/git.nix { inherit pkgs; } );
   nixvim = ( import ../../programs/nvim.nix/nvim.nix { inherit pkgs config; } );
-  noctalia = ( import ../../programs/noctalia.nix { inherit pkgs; } );
+  noctalia = ( import ../../programs/noctalia/noctalia.nix { inherit pkgs; } );
   qutebrowser = (import ../../programs/qutebrowser.nix/qutebrowser.nix { inherit pkgs config; });
   ssh = ( import ../../programs/ssh.nix { inherit config; } );
   starship = ( import ../../programs/starship.nix { inherit pkgs config; });
