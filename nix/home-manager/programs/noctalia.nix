@@ -52,7 +52,8 @@ in
       panel = {
         clipboard_placement = "attached";
 
-        control_center_placement = "attached";
+        control_center_placement = "floating";
+        control_center_position = "center";
       };
       session = {
         actions = [

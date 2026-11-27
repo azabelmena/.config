@@ -3,7 +3,8 @@
   "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
   "Mod+Delete" = "spawn noctalia msg session lock";
   "Ctrl+Alt+Delete" = "session-quit skip-confirmation";
-  "Mod+I" = "spawn noctalia msg panel-open control-center";
+  "Mod+I" = "spawn noctalia msg panel-toggle control-center";
+  "Mod+Shift+I" = "spawn noctalia msg settings-toggle";
 
   "Mod+Return" = "spawn foot";
   "Mod+B" = "spawn qutebrowser";
