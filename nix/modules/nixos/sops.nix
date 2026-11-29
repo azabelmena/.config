@@ -17,6 +17,10 @@ in
     keyFile = "${home}/sops/age/keys.txt";
     generateKey = true;
   };
+  gnupg = {
+    sshKeyPaths = [
+    ];
+  };
 
   secrets = {
     alec-password = {
