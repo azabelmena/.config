@@ -41,7 +41,7 @@ in
         "${home}/.ssh/id_cayley"
       ];
       KexAlgorithms = "=+diffie-hellman-group14-sha1";
-      HostKeyAlgorithms = "=+ssh-rsa";
+      HostKeyAlgorithms = "=+ssh-ed25519";
       Ciphers = "=+aes128-cbc";
       ConnectTimeout = "10";
       PasswordAuthentication = "no";
@@ -57,7 +57,6 @@ in
       identityFile = [
         "${home}/.ssh/id_weyl"
       ];
-      HostKeyAlgorithms = "=+ssh-rsa";
       ConnectTimeout = "10";
       PasswordAuthentication = "no";
       addKeysToAgent = "yes";
@@ -71,7 +70,6 @@ in
       identityFile = [
         "${home}/.ssh/id_tartaglia"
       ];
-      HostKeyAlgorithms = "=+ssh-rsa";
       ConnectTimeout = "10";
       PasswordAuthentication = "no";
       addKeysToAgent = "yes";
