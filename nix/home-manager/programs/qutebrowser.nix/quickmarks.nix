@@ -79,7 +79,7 @@
   sagemath = "https://www.sagemath.org/";
   scihub = "https://sci-hub.st/";
   sidim = "http://sidim.org/index.html";
-  springerverlag = "https://www.springer.com/gp/mathematics";
+  springer= "https://www.springer.com/gp/mathematics";
   stackexchange = "https://stackexchange.com/";
   submittable= "https://manager.submittable.com/login";
   system76 = "https://system76.com/";
