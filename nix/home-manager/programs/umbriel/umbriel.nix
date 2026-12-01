@@ -15,8 +15,14 @@
     };
 
     layout = {
-      mode = "dwindle";
+      mode = "scrolling";
       gap = 5;
+      extent_presets = [ 0.5 1 ];
+
+      scrolling = {
+        default_extent_fraction = 0.5;
+        center_underfull_strip = true;
+      };
     };
 
     appearance = {

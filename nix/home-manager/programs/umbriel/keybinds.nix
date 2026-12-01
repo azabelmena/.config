@@ -30,6 +30,8 @@
   "Mod+Tab" = "window-focus-next";
   "Mod+Shift+Tab" = "window-focus-previous";
 
+  "Mod+R" = "window-cycle-primary-extent";
+
   "Mod+1" = "workspace-switch 1";
   "Mod+2" = "workspace-switch 2";
   "Mod+3" = "workspace-switch 3";

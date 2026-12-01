@@ -6,7 +6,7 @@
     hdr = "auto";
 
     workspaces = "dynamic";
-    workspace_axis = "horizontal";
+    workspace_axis = "vertical";
   };
 
   "eDP-1" = {
