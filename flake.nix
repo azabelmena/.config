@@ -13,12 +13,12 @@
 
     nix-colors.url = "github:misterio77/nix-colors";
 
-    nixvim = {
-      url = "github:nix-community/nixvim/";
+    nixvim.url = "github:nix-community/nixvim/";
+
+    stylix = {
+      url = "github:danth/stylix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    stylix.url = "github:danth/stylix";
 
     sops-nix = {
       url = "github:Mic92/sops-nix";
