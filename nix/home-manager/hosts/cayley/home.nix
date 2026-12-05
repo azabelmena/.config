@@ -2,7 +2,7 @@
 {
   username = "alec";
   homeDirectory = "/home/alec";
-  stateVersion = "26.11";
+  stateVersion = "27.05";
 
   sessionVariables = {
     EDITOR = "nvim";

@@ -43,7 +43,7 @@
 
   documentation = ( import ../../modules/nixos/documentation.nix  );
 
-  system.stateVersion = "26.11";
+  system.stateVersion = "27.05";
 
   stylix = ( import ../../modules/nixos/stylix.nix { inherit pkgs config; } );
 

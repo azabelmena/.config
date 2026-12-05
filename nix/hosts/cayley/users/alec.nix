@@ -31,7 +31,7 @@
     mako
     mpv
     neo-cowsay
-    nvtopPackages.full
+    nvtop
     obs-studio
     papirus-icon-theme
     passage
