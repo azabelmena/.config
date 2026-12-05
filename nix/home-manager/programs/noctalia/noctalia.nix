@@ -17,12 +17,6 @@ in
 
   settings = {
 
-    theme = {
-      mode = "dark";
-      source = "builtin";
-      builtin = "Gruvbox";
-    };
-
     shell = ( import ./shell.nix { inherit pkgs; } );
 
     control_center = {
@@ -66,7 +60,7 @@ in
       show_actions = true;
       layer = "top";
       scale = 1;
-      background_opacity = 1;
+      background_opacity = 1.0;
       offset_x = 20;
       offset_y = 8;
 
@@ -85,7 +79,7 @@ in
     osd = {
       position = "top_right";
       scale = 1;
-      background_opacity = 1;
+      background_opacity = 1.0;
       offset_x = 20;
       offset_y = 8;
 
