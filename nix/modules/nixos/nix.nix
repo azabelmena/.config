@@ -20,10 +20,23 @@ in
       "benchmark"
       "nixos-test"
     ];
+
+    builders-use-substitutes = true;
   };
 
   nixPath = [
     "nixpkgs=/nix/var/nix/profiles/per-user/root/channels/nixos/nixpkgs"
     "nixos-config=${home}/.config/nix/hosts/${host}/configuration.nix"
+  ];
+
+  distributedBuilds = true;
+  buildMachines = [
+    {
+      hostName = "cayley.angora-hammerhead.ts.net";
+      system = "x86_64-linux";
+      protocol = "ssh-ng";
+      maxJobs = 3;
+      supportedFeatures = [ "nixos-test" "benchmark" "big-parallel" "kvm" ];
+    }
   ];
 }
