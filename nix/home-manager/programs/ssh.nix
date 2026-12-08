@@ -48,7 +48,7 @@ in
       addKeysToAgent = "yes";
       hashKnownHosts = true;
       serverAliveInterval = 512;
-
+      user = "alec";
     };
 
     "weyl.angora-hammerhead.ts.net" = {
