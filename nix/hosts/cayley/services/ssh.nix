@@ -40,6 +40,7 @@
   allowSFTP = true;
 
   ports = [
+    22
     16384
   ];
 }
