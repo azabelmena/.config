@@ -34,7 +34,7 @@ in
     {
       hostName = "cayley.angora-hammerhead.ts.net";
       system = "x86_64-linux";
-      protocol = "ssh-ng";
+      protocol = "ssh";
       maxJobs = 3;
       supportedFeatures = [ "nixos-test" "benchmark" "big-parallel" "kvm" ];
     }
