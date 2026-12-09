@@ -5,7 +5,7 @@
 
   groups = {
     ssh-users = {};
-    heron = { gid = 500; };
+    heron = {};
   };
 
   users = {
