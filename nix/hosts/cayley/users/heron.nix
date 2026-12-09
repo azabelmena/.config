@@ -2,6 +2,8 @@
   isSystemUser = true;
   createHome = false;
 
+  uid = 500;
+
   group = "heron";
 
   extraGroups = [
