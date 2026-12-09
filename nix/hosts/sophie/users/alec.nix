@@ -25,14 +25,12 @@
     gamemode
     home-manager
     htop-vim
-    inkscape-with-extensions
     just
     libnotify
     localsend
     mako
     mpv
     neo-cowsay
-    obs-studio
     papirus-icon-theme
     passage
     pavucontrol
