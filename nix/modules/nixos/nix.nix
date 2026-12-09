@@ -1,7 +1,8 @@
-{ pkgs, config, ... }:
+ pkgs, config, ... }:
 let
 home = config.home-manager.users.alec.home.homeDirectory;
 host = config.networking.hostName;
+remot-host = "cayley";
 in
 {
   package = pkgs.nixVersions.stable;
@@ -34,7 +35,7 @@ in
 
   buildMachines = [
     {
-      hostName = "${host}.angora-hammerhead.ts.net";
+      hostName = "${remote-host}.angora-hammerhead.ts.net";
       sshUser = "heron";
       sshKey = "${home}/.ssh/id_heron";
       system = "x86_64-linux";
