@@ -11,7 +11,7 @@
   ];
 
   openssh.authorizedKeys.keys = [
-    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICCympY2+MVfeu9yOUqzbC5ywbRrAO9cNWXaMArjoz3p alec@cayley"
+    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINIMvl0cCja7bobyCwcaCP42aTzLONKxDBvN3zuMEkKX alec@cayley"
   ];
 
   useDefaultShell = true;

@@ -42,6 +42,15 @@ in
       protocol = "ssh-ng";
       maxJobs = 8;
     }
+    {
+      hostName = "127.0.0.1";
+      sshUser = "heron";
+      sshKey = "${home}/.ssh/id_hero";
+      system = "x86_64-linux";
+      supportedFeatures = [ "nixos-test" "big-parallel" "kvm" ];
+      protocol = "ssh-ng";
+      maxJobs = 8;
+    }
   ];
 
 }
