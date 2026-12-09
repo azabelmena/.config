@@ -1,8 +1,8 @@
- pkgs, config, ... }:
+{ pkgs, config, ... }:
 let
 home = config.home-manager.users.alec.home.homeDirectory;
 host = config.networking.hostName;
-remot-host = "cayley";
+remote-host = "cayley";
 in
 {
   package = pkgs.nixVersions.stable;
