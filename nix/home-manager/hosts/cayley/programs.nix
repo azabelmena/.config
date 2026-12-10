@@ -12,6 +12,7 @@
   nixvim = ( import ../../programs/nvim.nix/nvim.nix { inherit pkgs config; } );
   noctalia = ( import ../../programs/noctalia/noctalia.nix { inherit pkgs; } );
   qutebrowser = (import ../../programs/qutebrowser.nix/qutebrowser.nix { inherit pkgs config; });
+  sonora = ( import ../../programs/sonora.nix { inherit pkgs; });
   ssh = ( import ../../programs/ssh.nix { inherit config; } );
   starship = ( import ../../programs/starship.nix { inherit pkgs config; });
   tmux = (import ../../programs/tmux.nix { inherit pkgs; });
