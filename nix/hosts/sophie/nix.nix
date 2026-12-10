@@ -14,7 +14,6 @@ in
     sandbox = true;
     experimental-features = ["nix-command" "flakes"];
     allowed-users = [ "@wheel" ];
-    trusted-users = [ "heron" ];
 
     system-features = [
       "kvm"
