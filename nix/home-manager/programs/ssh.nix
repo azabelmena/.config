@@ -40,7 +40,7 @@ in
       identityFile = [
         "${home}/.ssh/id_cayley"
       ];
-      KexAlgorithms = "=+diffie-hellman-group14-sha1";
+      KexAlgorithms = "=+mlkem768x25519-sha256";
       HostKeyAlgorithms = "=+ssh-ed25519";
       Ciphers = "=+aes128-cbc";
       ConnectTimeout = "10";

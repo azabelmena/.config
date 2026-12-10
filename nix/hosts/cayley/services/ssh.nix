@@ -15,8 +15,7 @@
 
     HostKeyAlgorithms = "ssh-ed25519-cert-v01@openssh.com,ssh-ed25519";
     KexAlgorithms = [
-      "curve25519-sha256@libssh.org"
-      "diffie-hellman-group-exchange-sha256"
+      "mlkem768x25519-sha256"
     ];
     Ciphers = [
       "aes256-ctr"
