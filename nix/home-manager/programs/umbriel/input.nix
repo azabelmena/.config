@@ -24,10 +24,11 @@
   touchpad = {
     tap = false;
     natural_scroll = true;
-    left_handed = true;
+    left_handed = false;
     accel_profile = "adaptive";
     disable_while_typing = true;
     scroll_method = "two_finger";
+    click_method = "button_areas";
   };
 
   mouse = {
