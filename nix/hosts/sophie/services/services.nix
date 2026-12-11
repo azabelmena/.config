@@ -6,6 +6,8 @@
 
   displayManager.noctalia-greeter = ( import ../../../modules/nixos/noctalia-greeter.nix { inherit pkgs; } );
 
+  gvfs.enable = true;
+
   fprintd = ( import ../../../modules/nixos/services/fprintd.nix { inherit pkgs; } );
 
   fwupd = ( import ../../../modules/nixos/services/fwupd.nix { inherit pkgs; } );

@@ -7,6 +7,7 @@
     inputs.nix-colors.homeManagerModules.default
     inputs.noctalia-greeter.nixosModules.default
     inputs.umbriel.nixosModules.default
+    inputs.luciole.nixosModules.default
     inputs.sops-nix.nixosModules.sops
     inputs.stylix.nixosModules.stylix
   ];
