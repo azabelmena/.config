@@ -6,6 +6,8 @@
     browser = {
       view_mode = "grid";
       show_hidden = false;
+
+      color_scheme = "auto";
     };
   };
 }

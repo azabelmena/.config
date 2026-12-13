@@ -10,6 +10,8 @@
 
   zsh.enable = true;
   umbriel.enable = true;
+  luciole.enable = true;
+
   steam = {
     enable = true;
     remotePlay.openFirewall = true;

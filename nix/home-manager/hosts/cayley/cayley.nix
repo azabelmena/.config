@@ -6,6 +6,7 @@
     inputs.nixvim.homeModules.nixvim
     inputs.noctalia.homeModules.default
     inputs.umbriel.homeModules.default
+    inputs.luciole.homeModules.default
     inputs.sonora.homeModules.default
   ];
   colorScheme = inputs.nix-colors.colorSchemes.gruvbox-dark-soft;

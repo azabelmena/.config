@@ -6,6 +6,8 @@
 
   displayManager.noctalia-greeter = ( import ../../../modules/nixos/noctalia-greeter.nix { inherit pkgs; } );
 
+  gvfs.enable = true;
+
   jellyfin = ( import ./jellyfin.nix { inherit pkgs; } );
 
   logind = ( import ../../../modules/nixos/services/logind.nix );
