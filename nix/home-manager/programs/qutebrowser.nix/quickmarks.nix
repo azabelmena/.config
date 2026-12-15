@@ -78,7 +78,7 @@
   remarkable = "https://app.remarkable.com/";
   sagemath = "https://www.sagemath.org/";
   scihub = "https://sci-hub.st/";
-  sidim = "http://sidim.org/index.html";
+  sidim = "https://sites.google.com/view/sidimpermanente/home";
   springer= "https://www.springer.com/gp/mathematics";
   stackexchange = "https://stackexchange.com/";
   submittable= "https://manager.submittable.com/login";
