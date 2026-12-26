@@ -1,105 +1,106 @@
 {
   enable = true;
   settings = {
+    logo = "none";
     display = {
       separator = "   ";
     };
     modules = [
       {
         type = "custom";
-        format = "┌──────────────────────────────────────────────────────────────────────────┐";
+        format = " ┌──────────────────────────────────────────────────────────────────────────┐";
       }
       {
         type = "os";
-        key = "󱄅 OS";
+        key = " 󱄅 OS";
         keyColor = "yellow";
       }
       {
         type = "kernel";
-        key = "│ ├";
+        key = " │ ├";
         keyColor = "yellow";
       }
       {
         type = "packages";
-        key = "│ ├󰏓";
+        key = " │ ├󰏓";
         keyColor = "yellow";
       }
       {
         type = "shell";
-        key = "│ ├";
+        key = " │ ├";
         keyColor = "yellow";
       }
       {
         type = "terminal";
-        key = "│ └";
+        key = " │ └";
         keyColor = "yellow";
       }
       {
         type = "custom";
-        format = "├──────────────────────────────────────────────────────────────────────────┤";
+        format = " ├──────────────────────────────────────────────────────────────────────────┤";
       }
       {
         type = "host";
-        key = "󰇅 PC";
+        key = " 󰇅 PC";
         keyColor = "green";
       }
       {
         type = "cpu";
-        key = "│ ├󰻠";
+        key = " │ ├󰻠";
         keyColor = "green";
       }
       {
         type = "gpu";
-        key = "│ ├";
+        key = " │ ├";
         keyColor = "green";
       }
       {
         type = "disk";
-        key = "│ ├󰋊";
+        key = " │ ├󰋊";
         keyColor = "green";
       }
       {
         type = "memory";
-        key = "│ ├";
+        key = " │ ├";
         keyColor = "green";
       }
       {
         type = "swap";
-        key = "│ ├󰓡";
+        key = " │ ├󰓡";
         keyColor = "green";
       }
       {
         type = "uptime";
-        key = "│ ├󰅐";
+        key = " │ ├󰅐";
         keyColor = "green";
       }
       {
         type = "display";
-        key = "│ └󰍹";
+        key = " │ └󰍹";
         keyColor = "green";
       }
       {
         type = "custom";
-        format = "├──────────────────────────────────────────────────────────────────────────┤";
+        format = " ├──────────────────────────────────────────────────────────────────────────┤";
       }
       {
         type = "sound";
-        key = " SND";
+        key = "  SND";
         keyColor = "cyan";
       }
       {
         type = "player";
-        key = "│ ├";
+        key = " │ ├";
         keyColor = "cyan";
       }
       {
         type = "media";
-        key = "│ └";
+        key = " │ └";
         keyColor = "cyan";
       }
       {
         type = "custom";
-        format = "└──────────────────────────────────────────────────────────────────────────┘";
+        format = " └──────────────────────────────────────────────────────────────────────────┘";
       }
     ];
   };
