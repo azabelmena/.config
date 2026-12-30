@@ -41,6 +41,7 @@
     protonup-ng
     qbittorrent
     ripgrep
+    signal-desktop
     sops
     system76-keyboard-configurator
     tailscale

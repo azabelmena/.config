@@ -27,7 +27,6 @@
     htop-vim
     just
     libnotify
-    localsend
     mako
     mpv
     neo-cowsay
@@ -40,6 +39,7 @@
     qbittorrent
     qmk
     ripgrep
+    signal-desktop
     sops
     system76-keyboard-configurator
     tailscale
