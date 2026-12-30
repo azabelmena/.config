@@ -20,7 +20,7 @@
 
   printing = ( import ../../../modules/nixos/services/printing.nix );
 
-  tailscale = ( import ./tailscale.nix { inherit pkgs; } );
+  tailscale = ( import ../../../modules/nixos/services/tailscale.nix { inherit pkgs; } );
 
   power-profiles-daemon = ( import ./power-profile.nix { inherit pkgs; } );
 
