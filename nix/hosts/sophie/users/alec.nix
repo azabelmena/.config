@@ -17,23 +17,21 @@
   packages = with pkgs; [
     age
     bat
-    blueman
     discord
     eza
     fortune
     framework-tool
-    gamemode
     home-manager
     htop-vim
+    inkscape-with-extensions
     just
-    libnotify
-    mako
     mpv
     neo-cowsay
-    papirus-icon-theme
+    nvtop
+    obs-studio
     passage
-    pavucontrol
     prismlauncher
+    proton-authenticator
     protontricks
     protonup-ng
     qbittorrent
@@ -42,9 +40,8 @@
     signal-desktop
     sops
     system76-keyboard-configurator
-    tailscale
     texliveFull
-    wl-clipboard
-    xdg-desktop-portal-gtk
+    typst
+    virt-manager
   ];
 }
