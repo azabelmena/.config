@@ -12,7 +12,6 @@
       automake
       bc
       btop
-      cmake
       coreutils
       file
       gcc
@@ -28,18 +27,13 @@
       lshw
       man-pages
       man-pages-posix
-      mesa-demos
       openssh
       openvpn
-      proton-authenticator
       python3
       qemu
       qt5.qtgraphicaleffects
       qt5.qtquickcontrols2
       sqlite
-      typst
-      vim-full
-      virt-manager
   ];
 
 }
