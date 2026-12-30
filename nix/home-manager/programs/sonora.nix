@@ -5,7 +5,7 @@
   settings = {
     playback.gapless = true;
     appearance.theme = "gruvbox/dark";
-    local_folders = [
+    library.folders = [
       "~/Audio/Music"
     ];
   };
